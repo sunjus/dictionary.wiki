@@ -1,2 +1,4 @@
 Welcome to the dictionary wiki!
-# **$ yarn global add json-server**
+# Get a full fake REST API
+**$ yarn global add json-server**
+**json-server --watch ./src/db/json --port 3001**
